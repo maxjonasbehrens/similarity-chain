@@ -1,0 +1,89 @@
+cff-version: 1.2.0
+message: "If you use these resources, please cite the paper and this repository."
+type: software
+title: "The Similarity Chain: catalogs, agent skill and validation code"
+version: 1.0.0
+date-released: 2026-11-30
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: >-
+  Resources for the paper "The Similarity Chain: A Specification Protocol for Data Integration": the task catalog, the catalogs of conditions and dissimilarity functions, the agent skill, and the code, protocols and aggregated results of two plasmode studies and a user study. Code is released under the MIT License; catalogs, skill text, protocols and study materials under CC BY 4.0.
+keywords:
+  - data integration
+  - similarity
+  - small data
+  - evidence synthesis
+  - meta-analysis
+  - pooling
+  - plasmode simulation
+  - reproducibility
+  - AI agent
+authors:
+  - family-names: Behrens
+    given-names: Max
+    affiliation: "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+    orcid: "https://orcid.org/0000-0002-4185-4702"
+  - family-names: Kober
+    given-names: Nils
+    affiliation: "Mathematical Institute, University of Freiburg, Freiburg, Germany"
+  - family-names: Farhadizadeh
+    given-names: Maryam
+    affiliation: "Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany; Institute of General Practice / Family Medicine, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany"
+  - family-names: Habenicht
+    given-names: Hannah
+    affiliation: "Department of Biometry and Environmental System Analysis, University of Freiburg, Freiburg, Germany"
+  - family-names: Hackenberg
+    given-names: Maren
+    affiliation: "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+  - family-names: Kabus
+    given-names: Fabian
+    affiliation: "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+  - family-names: Kwarteng
+    given-names: Nana
+    affiliation: "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+  - family-names: Pfaffenlehner
+    given-names: Michelle
+    affiliation: "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+  - family-names: Schächter
+    given-names: Clemens
+    affiliation: "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+  - family-names: Binder
+    given-names: Harald
+    affiliation: "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+  - family-names: Binder
+    given-names: Nadine
+    affiliation: "Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany; Institute of General Practice / Family Medicine, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany"
+  - family-names: Hertel
+    given-names: Johannes
+    affiliation: "Department of Psychiatry and Psychotherapy, University Medicine Greifswald, Greifswald, Germany"
+preferred-citation:
+  type: article
+  status: in-preparation
+  title: "The Similarity Chain: A Specification Protocol for Data Integration"
+  year: 2026
+  authors:
+    - family-names: Behrens
+      given-names: Max
+    - family-names: Kober
+      given-names: Nils
+    - family-names: Farhadizadeh
+      given-names: Maryam
+    - family-names: Habenicht
+      given-names: Hannah
+    - family-names: Hackenberg
+      given-names: Maren
+    - family-names: Kabus
+      given-names: Fabian
+    - family-names: Kwarteng
+      given-names: Nana
+    - family-names: Pfaffenlehner
+      given-names: Michelle
+    - family-names: Schächter
+      given-names: Clemens
+    - family-names: Binder
+      given-names: Harald
+    - family-names: Binder
+      given-names: Nadine
+    - family-names: Hertel
+      given-names: Johannes

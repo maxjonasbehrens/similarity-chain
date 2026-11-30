@@ -1,0 +1,34 @@
+# Individual records: never tracked. Regenerate with the scripts named.
+# Rscript export_rotterdam.R
+validation/instrument-plasmode/rotterdam.csv
+# Rscript build_packets.R
+user-study/packets/*/data/target_T.csv
+# Rscript build_packets.R
+user-study/packets/*/data/donor_studies.csv
+
+# NCHS downloads
+validation/icd-revision/*.dat
+validation/icd-revision/*.DAT
+validation/icd-revision/*.zip
+validation/icd-revision/*.ZIP
+validation/icd-revision/*.sas
+
+# Participants' answers and rating sheets
+user-study/raw/
+user-study/scoring/*.csv
+
+.venv/
+__pycache__/
+.DS_Store
+.Rhistory
+
+# Generated or tool files
+validation/pooling-plasmode/plasmode/cells_sanity.csv
+validation/pooling-plasmode/plasmode/summary_sanity.json
+user-study/redcap/records_import.csv
+user-study/redcap/walkthrough_project.xml
+user-study/redcap/pdf/
+*_DATA_*.csv
+.RData
+.Rproj.user/
+.claude/

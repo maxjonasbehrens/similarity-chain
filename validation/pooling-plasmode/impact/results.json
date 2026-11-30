@@ -1,0 +1,2908 @@
+{
+  "protocol": "../PROTOCOL.md (Case I)",
+  "seed": 20260902,
+  "repeats": 20,
+  "P1_rho_membership_harm": 0.296418,
+  "P2_rho_slopeA_harm": 0.288795,
+  "check_stability": 0.714524,
+  "P3_mean_harm": {
+    "FALSE": 0.00298,
+    "TRUE": 0.006056
+  },
+  "P4": {
+    "C_le_N": 4,
+    "C_near_U": 13,
+    "T_worst_small": {
+      "SKB": true,
+      "HIT I": true,
+      "NABIS": true,
+      "SLIN": true
+    }
+  },
+  "pairs_split_averaged": [
+    {
+      "target": "CSTAT",
+      "donor": "APOE",
+      "membership_c": 0.773913,
+      "slopeA": 0.724043,
+      "harm": 0.005097,
+      "pass": 0.55,
+      "dev_slopeA": 0.275957,
+      "cross": true
+    },
+    {
+      "target": "EBIC",
+      "donor": "APOE",
+      "membership_c": 0.696585,
+      "slopeA": 0.946502,
+      "harm": -0.000516,
+      "pass": 0.8,
+      "dev_slopeA": 0.053498,
+      "cross": false
+    },
+    {
+      "target": "HIT I",
+      "donor": "APOE",
+      "membership_c": 0.774172,
+      "slopeA": 0.780926,
+      "harm": 0.005846,
+      "pass": 0.8,
+      "dev_slopeA": 0.219074,
+      "cross": true
+    },
+    {
+      "target": "HIT II",
+      "donor": "APOE",
+      "membership_c": 0.720827,
+      "slopeA": 0.59398,
+      "harm": 0.010438,
+      "pass": 0.3,
+      "dev_slopeA": 0.40602,
+      "cross": true
+    },
+    {
+      "target": "NABIS",
+      "donor": "APOE",
+      "membership_c": 0.798353,
+      "slopeA": 0.699834,
+      "harm": 0.004466,
+      "pass": 0.5,
+      "dev_slopeA": 0.300166,
+      "cross": true
+    },
+    {
+      "target": "PEG",
+      "donor": "APOE",
+      "membership_c": 0.802864,
+      "slopeA": 0.730402,
+      "harm": 0.004486,
+      "pass": 0.55,
+      "dev_slopeA": 0.269598,
+      "cross": true
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "APOE",
+      "membership_c": 0.770799,
+      "slopeA": 0.402024,
+      "harm": 0.005087,
+      "pass": 0.15,
+      "dev_slopeA": 0.597976,
+      "cross": true
+    },
+    {
+      "target": "SAP",
+      "donor": "APOE",
+      "membership_c": 0.75608,
+      "slopeA": 0.543248,
+      "harm": 0.01113,
+      "pass": 0.15,
+      "dev_slopeA": 0.456752,
+      "cross": true
+    },
+    {
+      "target": "SKB",
+      "donor": "APOE",
+      "membership_c": 0.867935,
+      "slopeA": 0.477491,
+      "harm": 0.009211,
+      "pass": 0.3,
+      "dev_slopeA": 0.522509,
+      "cross": true
+    },
+    {
+      "target": "SLIN",
+      "donor": "APOE",
+      "membership_c": 0.866355,
+      "slopeA": 0.823288,
+      "harm": 0.002657,
+      "pass": 0.85,
+      "dev_slopeA": 0.176712,
+      "cross": true
+    },
+    {
+      "target": "TCDB",
+      "donor": "APOE",
+      "membership_c": 0.800218,
+      "slopeA": 0.782197,
+      "harm": 0.006867,
+      "pass": 0.75,
+      "dev_slopeA": 0.217803,
+      "cross": false
+    },
+    {
+      "target": "TINT",
+      "donor": "APOE",
+      "membership_c": 0.74597,
+      "slopeA": 0.741247,
+      "harm": 0.009712,
+      "pass": 0.7,
+      "dev_slopeA": 0.258753,
+      "cross": true
+    },
+    {
+      "target": "TIUS",
+      "donor": "APOE",
+      "membership_c": 0.716525,
+      "slopeA": 0.637636,
+      "harm": 0.007438,
+      "pass": 0.3,
+      "dev_slopeA": 0.362364,
+      "cross": true
+    },
+    {
+      "target": "UK4",
+      "donor": "APOE",
+      "membership_c": 0.754215,
+      "slopeA": 0.92105,
+      "harm": 0.002005,
+      "pass": 0.9,
+      "dev_slopeA": 0.07895,
+      "cross": false
+    },
+    {
+      "target": "APOE",
+      "donor": "CSTAT",
+      "membership_c": 0.773913,
+      "slopeA": 1.277111,
+      "harm": 0.001775,
+      "pass": 0.5,
+      "dev_slopeA": 0.277111,
+      "cross": true
+    },
+    {
+      "target": "EBIC",
+      "donor": "CSTAT",
+      "membership_c": 0.695354,
+      "slopeA": 1.26975,
+      "harm": 0.005691,
+      "pass": 0.6,
+      "dev_slopeA": 0.26975,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "CSTAT",
+      "membership_c": 0.700227,
+      "slopeA": 1.166655,
+      "harm": -0.002589,
+      "pass": 0.75,
+      "dev_slopeA": 0.166655,
+      "cross": false
+    },
+    {
+      "target": "HIT II",
+      "donor": "CSTAT",
+      "membership_c": 0.66657,
+      "slopeA": 0.871374,
+      "harm": 0.000484,
+      "pass": 0.7,
+      "dev_slopeA": 0.128626,
+      "cross": false
+    },
+    {
+      "target": "NABIS",
+      "donor": "CSTAT",
+      "membership_c": 0.686963,
+      "slopeA": 0.967824,
+      "harm": 0.004343,
+      "pass": 0.85,
+      "dev_slopeA": 0.032176,
+      "cross": false
+    },
+    {
+      "target": "PEG",
+      "donor": "CSTAT",
+      "membership_c": 0.658729,
+      "slopeA": 0.932527,
+      "harm": 0.003181,
+      "pass": 0.75,
+      "dev_slopeA": 0.067473,
+      "cross": false
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "CSTAT",
+      "membership_c": 0.679945,
+      "slopeA": 0.668432,
+      "harm": 0.000245,
+      "pass": 0.5,
+      "dev_slopeA": 0.331568,
+      "cross": false
+    },
+    {
+      "target": "SAP",
+      "donor": "CSTAT",
+      "membership_c": 0.615416,
+      "slopeA": 0.756694,
+      "harm": 0.000879,
+      "pass": 0.55,
+      "dev_slopeA": 0.243306,
+      "cross": false
+    },
+    {
+      "target": "SKB",
+      "donor": "CSTAT",
+      "membership_c": 0.738441,
+      "slopeA": 0.797059,
+      "harm": -0.005701,
+      "pass": 0.4,
+      "dev_slopeA": 0.202941,
+      "cross": false
+    },
+    {
+      "target": "SLIN",
+      "donor": "CSTAT",
+      "membership_c": 0.709988,
+      "slopeA": 1.130078,
+      "harm": 0.001051,
+      "pass": 0.85,
+      "dev_slopeA": 0.130078,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "CSTAT",
+      "membership_c": 0.660497,
+      "slopeA": 1.016984,
+      "harm": 0.007867,
+      "pass": 1,
+      "dev_slopeA": 0.016984,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "CSTAT",
+      "membership_c": 0.608399,
+      "slopeA": 1.05574,
+      "harm": 0.001438,
+      "pass": 0.75,
+      "dev_slopeA": 0.05574,
+      "cross": false
+    },
+    {
+      "target": "TIUS",
+      "donor": "CSTAT",
+      "membership_c": 0.689882,
+      "slopeA": 0.821848,
+      "harm": 0.003118,
+      "pass": 0.75,
+      "dev_slopeA": 0.178152,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "CSTAT",
+      "membership_c": 0.692186,
+      "slopeA": 1.260747,
+      "harm": 0.006278,
+      "pass": 0.55,
+      "dev_slopeA": 0.260747,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "EBIC",
+      "membership_c": 0.696585,
+      "slopeA": 1.072063,
+      "harm": -0.002338,
+      "pass": 0.85,
+      "dev_slopeA": 0.072063,
+      "cross": false
+    },
+    {
+      "target": "CSTAT",
+      "donor": "EBIC",
+      "membership_c": 0.695354,
+      "slopeA": 0.839989,
+      "harm": 0.002269,
+      "pass": 0.8,
+      "dev_slopeA": 0.160011,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "EBIC",
+      "membership_c": 0.719112,
+      "slopeA": 0.939792,
+      "harm": 0.001671,
+      "pass": 0.95,
+      "dev_slopeA": 0.060208,
+      "cross": true
+    },
+    {
+      "target": "HIT II",
+      "donor": "EBIC",
+      "membership_c": 0.66167,
+      "slopeA": 0.724486,
+      "harm": 0.002875,
+      "pass": 0.7,
+      "dev_slopeA": 0.275514,
+      "cross": true
+    },
+    {
+      "target": "NABIS",
+      "donor": "EBIC",
+      "membership_c": 0.699935,
+      "slopeA": 0.838368,
+      "harm": 0.000286,
+      "pass": 0.9,
+      "dev_slopeA": 0.161632,
+      "cross": true
+    },
+    {
+      "target": "PEG",
+      "donor": "EBIC",
+      "membership_c": 0.709678,
+      "slopeA": 0.889133,
+      "harm": 0.001675,
+      "pass": 0.7,
+      "dev_slopeA": 0.110867,
+      "cross": true
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "EBIC",
+      "membership_c": 0.732879,
+      "slopeA": 0.513842,
+      "harm": 0.002489,
+      "pass": 0.25,
+      "dev_slopeA": 0.486158,
+      "cross": true
+    },
+    {
+      "target": "SAP",
+      "donor": "EBIC",
+      "membership_c": 0.669104,
+      "slopeA": 0.691979,
+      "harm": 0.001922,
+      "pass": 0.5,
+      "dev_slopeA": 0.308021,
+      "cross": true
+    },
+    {
+      "target": "SKB",
+      "donor": "EBIC",
+      "membership_c": 0.802688,
+      "slopeA": 0.567458,
+      "harm": 0.009613,
+      "pass": 0.3,
+      "dev_slopeA": 0.432542,
+      "cross": true
+    },
+    {
+      "target": "SLIN",
+      "donor": "EBIC",
+      "membership_c": 0.82908,
+      "slopeA": 0.966667,
+      "harm": -0.000148,
+      "pass": 1,
+      "dev_slopeA": 0.033333,
+      "cross": true
+    },
+    {
+      "target": "TCDB",
+      "donor": "EBIC",
+      "membership_c": 0.693655,
+      "slopeA": 0.927505,
+      "harm": -0.000036,
+      "pass": 1,
+      "dev_slopeA": 0.072495,
+      "cross": false
+    },
+    {
+      "target": "TINT",
+      "donor": "EBIC",
+      "membership_c": 0.697919,
+      "slopeA": 0.929504,
+      "harm": 0.002255,
+      "pass": 0.8,
+      "dev_slopeA": 0.070496,
+      "cross": true
+    },
+    {
+      "target": "TIUS",
+      "donor": "EBIC",
+      "membership_c": 0.688449,
+      "slopeA": 0.751834,
+      "harm": 0.002462,
+      "pass": 0.7,
+      "dev_slopeA": 0.248166,
+      "cross": true
+    },
+    {
+      "target": "UK4",
+      "donor": "EBIC",
+      "membership_c": 0.596149,
+      "slopeA": 1.103339,
+      "harm": -0.002654,
+      "pass": 0.85,
+      "dev_slopeA": 0.103339,
+      "cross": false
+    },
+    {
+      "target": "APOE",
+      "donor": "HIT I",
+      "membership_c": 0.774172,
+      "slopeA": 1.193032,
+      "harm": 0.002149,
+      "pass": 0.6,
+      "dev_slopeA": 0.193032,
+      "cross": true
+    },
+    {
+      "target": "CSTAT",
+      "donor": "HIT I",
+      "membership_c": 0.700227,
+      "slopeA": 0.898342,
+      "harm": 0.002485,
+      "pass": 0.8,
+      "dev_slopeA": 0.101658,
+      "cross": false
+    },
+    {
+      "target": "EBIC",
+      "donor": "HIT I",
+      "membership_c": 0.719112,
+      "slopeA": 1.0867,
+      "harm": 0.012797,
+      "pass": 0.85,
+      "dev_slopeA": 0.0867,
+      "cross": true
+    },
+    {
+      "target": "HIT II",
+      "donor": "HIT I",
+      "membership_c": 0.574971,
+      "slopeA": 0.742907,
+      "harm": 0.002535,
+      "pass": 0.6,
+      "dev_slopeA": 0.257093,
+      "cross": false
+    },
+    {
+      "target": "NABIS",
+      "donor": "HIT I",
+      "membership_c": 0.699807,
+      "slopeA": 0.772836,
+      "harm": 0.010241,
+      "pass": 0.7,
+      "dev_slopeA": 0.227164,
+      "cross": false
+    },
+    {
+      "target": "PEG",
+      "donor": "HIT I",
+      "membership_c": 0.700013,
+      "slopeA": 0.739834,
+      "harm": 0.010937,
+      "pass": 0.5,
+      "dev_slopeA": 0.260166,
+      "cross": false
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "HIT I",
+      "membership_c": 0.752101,
+      "slopeA": 0.555798,
+      "harm": 0.002802,
+      "pass": 0.25,
+      "dev_slopeA": 0.444202,
+      "cross": false
+    },
+    {
+      "target": "SAP",
+      "donor": "HIT I",
+      "membership_c": 0.660911,
+      "slopeA": 0.67968,
+      "harm": 0.002944,
+      "pass": 0.5,
+      "dev_slopeA": 0.32032,
+      "cross": false
+    },
+    {
+      "target": "SKB",
+      "donor": "HIT I",
+      "membership_c": 0.813685,
+      "slopeA": 0.61503,
+      "harm": 0.007908,
+      "pass": 0.3,
+      "dev_slopeA": 0.38497,
+      "cross": false
+    },
+    {
+      "target": "SLIN",
+      "donor": "HIT I",
+      "membership_c": 0.837433,
+      "slopeA": 0.918159,
+      "harm": 0.009342,
+      "pass": 0.8,
+      "dev_slopeA": 0.081841,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "HIT I",
+      "membership_c": 0.707136,
+      "slopeA": 0.8148,
+      "harm": 0.017164,
+      "pass": 0.8,
+      "dev_slopeA": 0.1852,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "HIT I",
+      "membership_c": 0.734434,
+      "slopeA": 0.849493,
+      "harm": 0.00905,
+      "pass": 0.75,
+      "dev_slopeA": 0.150507,
+      "cross": false
+    },
+    {
+      "target": "TIUS",
+      "donor": "HIT I",
+      "membership_c": 0.778298,
+      "slopeA": 0.68546,
+      "harm": 0.010307,
+      "pass": 0.5,
+      "dev_slopeA": 0.31454,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "HIT I",
+      "membership_c": 0.739054,
+      "slopeA": 1.052739,
+      "harm": 0.015329,
+      "pass": 0.9,
+      "dev_slopeA": 0.052739,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "HIT II",
+      "membership_c": 0.720827,
+      "slopeA": 1.372063,
+      "harm": 0.003751,
+      "pass": 0.45,
+      "dev_slopeA": 0.372063,
+      "cross": true
+    },
+    {
+      "target": "CSTAT",
+      "donor": "HIT II",
+      "membership_c": 0.66657,
+      "slopeA": 1.117737,
+      "harm": -0.001311,
+      "pass": 0.8,
+      "dev_slopeA": 0.117737,
+      "cross": false
+    },
+    {
+      "target": "EBIC",
+      "donor": "HIT II",
+      "membership_c": 0.66167,
+      "slopeA": 1.486917,
+      "harm": 0.005277,
+      "pass": 0.35,
+      "dev_slopeA": 0.486917,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "HIT II",
+      "membership_c": 0.574971,
+      "slopeA": 1.30884,
+      "harm": 0.000244,
+      "pass": 0.5,
+      "dev_slopeA": 0.30884,
+      "cross": false
+    },
+    {
+      "target": "NABIS",
+      "donor": "HIT II",
+      "membership_c": 0.684282,
+      "slopeA": 1.096885,
+      "harm": 0.004219,
+      "pass": 0.8,
+      "dev_slopeA": 0.096885,
+      "cross": false
+    },
+    {
+      "target": "PEG",
+      "donor": "HIT II",
+      "membership_c": 0.69051,
+      "slopeA": 1.127559,
+      "harm": 0.002072,
+      "pass": 0.6,
+      "dev_slopeA": 0.127559,
+      "cross": false
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "HIT II",
+      "membership_c": 0.717722,
+      "slopeA": 0.767308,
+      "harm": -0.000467,
+      "pass": 0.4,
+      "dev_slopeA": 0.232692,
+      "cross": false
+    },
+    {
+      "target": "SAP",
+      "donor": "HIT II",
+      "membership_c": 0.618779,
+      "slopeA": 0.876121,
+      "harm": -0.000705,
+      "pass": 0.5,
+      "dev_slopeA": 0.123879,
+      "cross": false
+    },
+    {
+      "target": "SKB",
+      "donor": "HIT II",
+      "membership_c": 0.805638,
+      "slopeA": 0.896134,
+      "harm": -0.003721,
+      "pass": 0.5,
+      "dev_slopeA": 0.103866,
+      "cross": false
+    },
+    {
+      "target": "SLIN",
+      "donor": "HIT II",
+      "membership_c": 0.820846,
+      "slopeA": 1.248506,
+      "harm": 0.002612,
+      "pass": 0.65,
+      "dev_slopeA": 0.248506,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "HIT II",
+      "membership_c": 0.691218,
+      "slopeA": 1.175832,
+      "harm": 0.006396,
+      "pass": 0.85,
+      "dev_slopeA": 0.175832,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "HIT II",
+      "membership_c": 0.692174,
+      "slopeA": 1.257763,
+      "harm": -0.00052,
+      "pass": 0.55,
+      "dev_slopeA": 0.257763,
+      "cross": false
+    },
+    {
+      "target": "TIUS",
+      "donor": "HIT II",
+      "membership_c": 0.726316,
+      "slopeA": 0.991494,
+      "harm": 0.000339,
+      "pass": 0.75,
+      "dev_slopeA": 0.008506,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "HIT II",
+      "membership_c": 0.695091,
+      "slopeA": 1.407273,
+      "harm": 0.008819,
+      "pass": 0.2,
+      "dev_slopeA": 0.407273,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "NABIS",
+      "membership_c": 0.798353,
+      "slopeA": 1.286141,
+      "harm": -0.000056,
+      "pass": 0.55,
+      "dev_slopeA": 0.286141,
+      "cross": true
+    },
+    {
+      "target": "CSTAT",
+      "donor": "NABIS",
+      "membership_c": 0.686963,
+      "slopeA": 1.010641,
+      "harm": 0.001607,
+      "pass": 0.85,
+      "dev_slopeA": 0.010641,
+      "cross": false
+    },
+    {
+      "target": "EBIC",
+      "donor": "NABIS",
+      "membership_c": 0.699935,
+      "slopeA": 1.299773,
+      "harm": -0.000248,
+      "pass": 0.6,
+      "dev_slopeA": 0.299773,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "NABIS",
+      "membership_c": 0.699807,
+      "slopeA": 1.133872,
+      "harm": 0.00041,
+      "pass": 0.8,
+      "dev_slopeA": 0.133872,
+      "cross": false
+    },
+    {
+      "target": "HIT II",
+      "donor": "NABIS",
+      "membership_c": 0.684282,
+      "slopeA": 0.878992,
+      "harm": 0.001885,
+      "pass": 0.7,
+      "dev_slopeA": 0.121008,
+      "cross": false
+    },
+    {
+      "target": "PEG",
+      "donor": "NABIS",
+      "membership_c": 0.647489,
+      "slopeA": 1.070026,
+      "harm": -0.000907,
+      "pass": 0.8,
+      "dev_slopeA": 0.070026,
+      "cross": false
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "NABIS",
+      "membership_c": 0.748149,
+      "slopeA": 0.637573,
+      "harm": 0.000272,
+      "pass": 0.4,
+      "dev_slopeA": 0.362427,
+      "cross": false
+    },
+    {
+      "target": "SAP",
+      "donor": "NABIS",
+      "membership_c": 0.701269,
+      "slopeA": 0.815927,
+      "harm": 0.000305,
+      "pass": 0.6,
+      "dev_slopeA": 0.184073,
+      "cross": false
+    },
+    {
+      "target": "SKB",
+      "donor": "NABIS",
+      "membership_c": 0.750093,
+      "slopeA": 0.676749,
+      "harm": 0.003576,
+      "pass": 0.4,
+      "dev_slopeA": 0.323251,
+      "cross": false
+    },
+    {
+      "target": "SLIN",
+      "donor": "NABIS",
+      "membership_c": 0.8,
+      "slopeA": 1.173944,
+      "harm": -0.000757,
+      "pass": 0.85,
+      "dev_slopeA": 0.173944,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "NABIS",
+      "membership_c": 0.669051,
+      "slopeA": 1.126598,
+      "harm": 0.001587,
+      "pass": 0.85,
+      "dev_slopeA": 0.126598,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "NABIS",
+      "membership_c": 0.702298,
+      "slopeA": 1.142917,
+      "harm": 0.001044,
+      "pass": 0.55,
+      "dev_slopeA": 0.142917,
+      "cross": false
+    },
+    {
+      "target": "TIUS",
+      "donor": "NABIS",
+      "membership_c": 0.69682,
+      "slopeA": 0.894425,
+      "harm": 0.000118,
+      "pass": 0.8,
+      "dev_slopeA": 0.105575,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "NABIS",
+      "membership_c": 0.684099,
+      "slopeA": 1.330965,
+      "harm": -0.000874,
+      "pass": 0.35,
+      "dev_slopeA": 0.330965,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "PEG",
+      "membership_c": 0.802864,
+      "slopeA": 1.294572,
+      "harm": 0.001685,
+      "pass": 0.5,
+      "dev_slopeA": 0.294572,
+      "cross": true
+    },
+    {
+      "target": "CSTAT",
+      "donor": "PEG",
+      "membership_c": 0.658729,
+      "slopeA": 0.998174,
+      "harm": 0.001338,
+      "pass": 0.9,
+      "dev_slopeA": 0.001826,
+      "cross": false
+    },
+    {
+      "target": "EBIC",
+      "donor": "PEG",
+      "membership_c": 0.709678,
+      "slopeA": 1.305031,
+      "harm": 0.001902,
+      "pass": 0.55,
+      "dev_slopeA": 0.305031,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "PEG",
+      "membership_c": 0.700013,
+      "slopeA": 1.1444,
+      "harm": 0.001429,
+      "pass": 0.8,
+      "dev_slopeA": 0.1444,
+      "cross": false
+    },
+    {
+      "target": "HIT II",
+      "donor": "PEG",
+      "membership_c": 0.69051,
+      "slopeA": 0.906852,
+      "harm": 0.001011,
+      "pass": 0.65,
+      "dev_slopeA": 0.093148,
+      "cross": false
+    },
+    {
+      "target": "NABIS",
+      "donor": "PEG",
+      "membership_c": 0.647489,
+      "slopeA": 1.017941,
+      "harm": -0.00003,
+      "pass": 0.9,
+      "dev_slopeA": 0.017941,
+      "cross": false
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "PEG",
+      "membership_c": 0.759365,
+      "slopeA": 0.656557,
+      "harm": -0.000317,
+      "pass": 0.4,
+      "dev_slopeA": 0.343443,
+      "cross": false
+    },
+    {
+      "target": "SAP",
+      "donor": "PEG",
+      "membership_c": 0.683209,
+      "slopeA": 0.776038,
+      "harm": 0.002269,
+      "pass": 0.5,
+      "dev_slopeA": 0.223962,
+      "cross": false
+    },
+    {
+      "target": "SKB",
+      "donor": "PEG",
+      "membership_c": 0.756496,
+      "slopeA": 0.662511,
+      "harm": 0.003752,
+      "pass": 0.35,
+      "dev_slopeA": 0.337489,
+      "cross": false
+    },
+    {
+      "target": "SLIN",
+      "donor": "PEG",
+      "membership_c": 0.816199,
+      "slopeA": 1.082731,
+      "harm": 0.002199,
+      "pass": 0.85,
+      "dev_slopeA": 0.082731,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "PEG",
+      "membership_c": 0.565649,
+      "slopeA": 1.128628,
+      "harm": 0.002324,
+      "pass": 0.9,
+      "dev_slopeA": 0.128628,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "PEG",
+      "membership_c": 0.713586,
+      "slopeA": 1.155641,
+      "harm": 0.000898,
+      "pass": 0.6,
+      "dev_slopeA": 0.155641,
+      "cross": false
+    },
+    {
+      "target": "TIUS",
+      "donor": "PEG",
+      "membership_c": 0.711125,
+      "slopeA": 0.909925,
+      "harm": -0.00036,
+      "pass": 0.75,
+      "dev_slopeA": 0.090075,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "PEG",
+      "membership_c": 0.678995,
+      "slopeA": 1.2966,
+      "harm": 0.00318,
+      "pass": 0.55,
+      "dev_slopeA": 0.2966,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "PHARMOS",
+      "membership_c": 0.770799,
+      "slopeA": 1.609293,
+      "harm": 0.008881,
+      "pass": 0.25,
+      "dev_slopeA": 0.609293,
+      "cross": true
+    },
+    {
+      "target": "CSTAT",
+      "donor": "PHARMOS",
+      "membership_c": 0.679945,
+      "slopeA": 1.261567,
+      "harm": 0.002142,
+      "pass": 0.5,
+      "dev_slopeA": 0.261567,
+      "cross": false
+    },
+    {
+      "target": "EBIC",
+      "donor": "PHARMOS",
+      "membership_c": 0.732879,
+      "slopeA": 1.696133,
+      "harm": 0.014424,
+      "pass": 0.2,
+      "dev_slopeA": 0.696133,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "PHARMOS",
+      "membership_c": 0.752101,
+      "slopeA": 1.474572,
+      "harm": 0.004765,
+      "pass": 0.2,
+      "dev_slopeA": 0.474572,
+      "cross": false
+    },
+    {
+      "target": "HIT II",
+      "donor": "PHARMOS",
+      "membership_c": 0.717722,
+      "slopeA": 1.17111,
+      "harm": 0.002086,
+      "pass": 0.65,
+      "dev_slopeA": 0.17111,
+      "cross": false
+    },
+    {
+      "target": "NABIS",
+      "donor": "PHARMOS",
+      "membership_c": 0.748149,
+      "slopeA": 1.38474,
+      "harm": 0.008185,
+      "pass": 0.3,
+      "dev_slopeA": 0.38474,
+      "cross": false
+    },
+    {
+      "target": "PEG",
+      "donor": "PHARMOS",
+      "membership_c": 0.759365,
+      "slopeA": 1.323124,
+      "harm": 0.002322,
+      "pass": 0.55,
+      "dev_slopeA": 0.323124,
+      "cross": false
+    },
+    {
+      "target": "SAP",
+      "donor": "PHARMOS",
+      "membership_c": 0.664074,
+      "slopeA": 0.919541,
+      "harm": 0.001973,
+      "pass": 0.55,
+      "dev_slopeA": 0.080459,
+      "cross": false
+    },
+    {
+      "target": "SKB",
+      "donor": "PHARMOS",
+      "membership_c": 0.727512,
+      "slopeA": 1.09907,
+      "harm": -0.005384,
+      "pass": 0.5,
+      "dev_slopeA": 0.09907,
+      "cross": false
+    },
+    {
+      "target": "SLIN",
+      "donor": "PHARMOS",
+      "membership_c": 0.724023,
+      "slopeA": 1.234692,
+      "harm": 0.008143,
+      "pass": 0.7,
+      "dev_slopeA": 0.234692,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "PHARMOS",
+      "membership_c": 0.774488,
+      "slopeA": 1.507166,
+      "harm": 0.010032,
+      "pass": 0.15,
+      "dev_slopeA": 0.507166,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "PHARMOS",
+      "membership_c": 0.649804,
+      "slopeA": 1.444972,
+      "harm": 0.004357,
+      "pass": 0.2,
+      "dev_slopeA": 0.444972,
+      "cross": false
+    },
+    {
+      "target": "TIUS",
+      "donor": "PHARMOS",
+      "membership_c": 0.733117,
+      "slopeA": 1.172766,
+      "harm": 0.002466,
+      "pass": 0.55,
+      "dev_slopeA": 0.172766,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "PHARMOS",
+      "membership_c": 0.728239,
+      "slopeA": 1.643157,
+      "harm": 0.015925,
+      "pass": 0.1,
+      "dev_slopeA": 0.643157,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "SAP",
+      "membership_c": 0.75608,
+      "slopeA": 1.309548,
+      "harm": 0.003053,
+      "pass": 0.5,
+      "dev_slopeA": 0.309548,
+      "cross": true
+    },
+    {
+      "target": "CSTAT",
+      "donor": "SAP",
+      "membership_c": 0.615416,
+      "slopeA": 1.072393,
+      "harm": 0.004388,
+      "pass": 0.75,
+      "dev_slopeA": 0.072393,
+      "cross": false
+    },
+    {
+      "target": "EBIC",
+      "donor": "SAP",
+      "membership_c": 0.669104,
+      "slopeA": 1.39462,
+      "harm": 0.00533,
+      "pass": 0.5,
+      "dev_slopeA": 0.39462,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "SAP",
+      "membership_c": 0.660911,
+      "slopeA": 1.203627,
+      "harm": 0.001584,
+      "pass": 0.75,
+      "dev_slopeA": 0.203627,
+      "cross": false
+    },
+    {
+      "target": "HIT II",
+      "donor": "SAP",
+      "membership_c": 0.618779,
+      "slopeA": 0.932179,
+      "harm": 0.001911,
+      "pass": 0.7,
+      "dev_slopeA": 0.067821,
+      "cross": false
+    },
+    {
+      "target": "NABIS",
+      "donor": "SAP",
+      "membership_c": 0.701269,
+      "slopeA": 1.00738,
+      "harm": 0.005209,
+      "pass": 0.85,
+      "dev_slopeA": 0.00738,
+      "cross": false
+    },
+    {
+      "target": "PEG",
+      "donor": "SAP",
+      "membership_c": 0.683209,
+      "slopeA": 1.031839,
+      "harm": 0.005901,
+      "pass": 0.7,
+      "dev_slopeA": 0.031839,
+      "cross": false
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "SAP",
+      "membership_c": 0.664074,
+      "slopeA": 0.663701,
+      "harm": 0.002309,
+      "pass": 0.4,
+      "dev_slopeA": 0.336299,
+      "cross": false
+    },
+    {
+      "target": "SKB",
+      "donor": "SAP",
+      "membership_c": 0.763235,
+      "slopeA": 0.739573,
+      "harm": 0.008981,
+      "pass": 0.6,
+      "dev_slopeA": 0.260427,
+      "cross": false
+    },
+    {
+      "target": "SLIN",
+      "donor": "SAP",
+      "membership_c": 0.751568,
+      "slopeA": 1.306755,
+      "harm": 0.005288,
+      "pass": 0.5,
+      "dev_slopeA": 0.306755,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "SAP",
+      "membership_c": 0.671586,
+      "slopeA": 1.129642,
+      "harm": 0.009941,
+      "pass": 0.85,
+      "dev_slopeA": 0.129642,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "SAP",
+      "membership_c": 0.615514,
+      "slopeA": 1.209554,
+      "harm": 0.004359,
+      "pass": 0.5,
+      "dev_slopeA": 0.209554,
+      "cross": false
+    },
+    {
+      "target": "TIUS",
+      "donor": "SAP",
+      "membership_c": 0.704597,
+      "slopeA": 0.957314,
+      "harm": 0.003169,
+      "pass": 0.75,
+      "dev_slopeA": 0.042686,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "SAP",
+      "membership_c": 0.658084,
+      "slopeA": 1.403323,
+      "harm": 0.008222,
+      "pass": 0.3,
+      "dev_slopeA": 0.403323,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "SKB",
+      "membership_c": 0.867935,
+      "slopeA": 1.080295,
+      "harm": 0.008689,
+      "pass": 0.65,
+      "dev_slopeA": 0.080295,
+      "cross": true
+    },
+    {
+      "target": "CSTAT",
+      "donor": "SKB",
+      "membership_c": 0.738441,
+      "slopeA": 0.903029,
+      "harm": 0.00382,
+      "pass": 0.7,
+      "dev_slopeA": 0.096971,
+      "cross": false
+    },
+    {
+      "target": "EBIC",
+      "donor": "SKB",
+      "membership_c": 0.802688,
+      "slopeA": 1.127711,
+      "harm": 0.019023,
+      "pass": 0.85,
+      "dev_slopeA": 0.127711,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "SKB",
+      "membership_c": 0.813685,
+      "slopeA": 0.975671,
+      "harm": 0.009804,
+      "pass": 1,
+      "dev_slopeA": 0.024329,
+      "cross": false
+    },
+    {
+      "target": "HIT II",
+      "donor": "SKB",
+      "membership_c": 0.805638,
+      "slopeA": 0.832141,
+      "harm": 0.005995,
+      "pass": 0.7,
+      "dev_slopeA": 0.167859,
+      "cross": false
+    },
+    {
+      "target": "NABIS",
+      "donor": "SKB",
+      "membership_c": 0.750093,
+      "slopeA": 0.885021,
+      "harm": 0.015259,
+      "pass": 0.9,
+      "dev_slopeA": 0.114979,
+      "cross": false
+    },
+    {
+      "target": "PEG",
+      "donor": "SKB",
+      "membership_c": 0.756496,
+      "slopeA": 0.882065,
+      "harm": 0.012124,
+      "pass": 0.45,
+      "dev_slopeA": 0.117935,
+      "cross": false
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "SKB",
+      "membership_c": 0.727512,
+      "slopeA": 0.602523,
+      "harm": 0.004689,
+      "pass": 0.35,
+      "dev_slopeA": 0.397477,
+      "cross": false
+    },
+    {
+      "target": "SAP",
+      "donor": "SKB",
+      "membership_c": 0.763235,
+      "slopeA": 0.639603,
+      "harm": 0.00873,
+      "pass": 0.45,
+      "dev_slopeA": 0.360397,
+      "cross": false
+    },
+    {
+      "target": "SLIN",
+      "donor": "SKB",
+      "membership_c": 0.74707,
+      "slopeA": 1.083837,
+      "harm": 0.000367,
+      "pass": 0.8,
+      "dev_slopeA": 0.083837,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "SKB",
+      "membership_c": 0.777436,
+      "slopeA": 1.099667,
+      "harm": 0.012809,
+      "pass": 0.9,
+      "dev_slopeA": 0.099667,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "SKB",
+      "membership_c": 0.754689,
+      "slopeA": 1.018144,
+      "harm": 0.004203,
+      "pass": 0.8,
+      "dev_slopeA": 0.018144,
+      "cross": false
+    },
+    {
+      "target": "TIUS",
+      "donor": "SKB",
+      "membership_c": 0.799678,
+      "slopeA": 0.810843,
+      "harm": 0.00999,
+      "pass": 0.65,
+      "dev_slopeA": 0.189157,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "SKB",
+      "membership_c": 0.772405,
+      "slopeA": 1.103455,
+      "harm": 0.019221,
+      "pass": 0.85,
+      "dev_slopeA": 0.103455,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "SLIN",
+      "membership_c": 0.866355,
+      "slopeA": 1.048836,
+      "harm": 0.001093,
+      "pass": 0.8,
+      "dev_slopeA": 0.048836,
+      "cross": true
+    },
+    {
+      "target": "CSTAT",
+      "donor": "SLIN",
+      "membership_c": 0.709988,
+      "slopeA": 0.700028,
+      "harm": 0.007668,
+      "pass": 0.55,
+      "dev_slopeA": 0.299972,
+      "cross": false
+    },
+    {
+      "target": "EBIC",
+      "donor": "SLIN",
+      "membership_c": 0.82908,
+      "slopeA": 1.016896,
+      "harm": 0.006522,
+      "pass": 0.95,
+      "dev_slopeA": 0.016896,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "SLIN",
+      "membership_c": 0.837433,
+      "slopeA": 0.720424,
+      "harm": 0.012298,
+      "pass": 0.55,
+      "dev_slopeA": 0.279576,
+      "cross": false
+    },
+    {
+      "target": "HIT II",
+      "donor": "SLIN",
+      "membership_c": 0.820846,
+      "slopeA": 0.607506,
+      "harm": 0.013357,
+      "pass": 0.25,
+      "dev_slopeA": 0.392494,
+      "cross": false
+    },
+    {
+      "target": "NABIS",
+      "donor": "SLIN",
+      "membership_c": 0.8,
+      "slopeA": 0.705466,
+      "harm": 0.009243,
+      "pass": 0.35,
+      "dev_slopeA": 0.294534,
+      "cross": false
+    },
+    {
+      "target": "PEG",
+      "donor": "SLIN",
+      "membership_c": 0.816199,
+      "slopeA": 0.727732,
+      "harm": 0.011285,
+      "pass": 0.35,
+      "dev_slopeA": 0.272268,
+      "cross": false
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "SLIN",
+      "membership_c": 0.724023,
+      "slopeA": 0.397973,
+      "harm": 0.007289,
+      "pass": 0.15,
+      "dev_slopeA": 0.602027,
+      "cross": false
+    },
+    {
+      "target": "SAP",
+      "donor": "SLIN",
+      "membership_c": 0.751568,
+      "slopeA": 0.527647,
+      "harm": 0.012549,
+      "pass": 0.15,
+      "dev_slopeA": 0.472353,
+      "cross": false
+    },
+    {
+      "target": "SKB",
+      "donor": "SLIN",
+      "membership_c": 0.74707,
+      "slopeA": 0.608054,
+      "harm": -0.007048,
+      "pass": 0.25,
+      "dev_slopeA": 0.391946,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "SLIN",
+      "membership_c": 0.821613,
+      "slopeA": 0.809434,
+      "harm": 0.019749,
+      "pass": 0.75,
+      "dev_slopeA": 0.190566,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "SLIN",
+      "membership_c": 0.695393,
+      "slopeA": 0.777926,
+      "harm": 0.00804,
+      "pass": 0.7,
+      "dev_slopeA": 0.222074,
+      "cross": false
+    },
+    {
+      "target": "TIUS",
+      "donor": "SLIN",
+      "membership_c": 0.794684,
+      "slopeA": 0.643318,
+      "harm": 0.008037,
+      "pass": 0.4,
+      "dev_slopeA": 0.356682,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "SLIN",
+      "membership_c": 0.791658,
+      "slopeA": 0.939601,
+      "harm": 0.012416,
+      "pass": 0.85,
+      "dev_slopeA": 0.060399,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "TCDB",
+      "membership_c": 0.800218,
+      "slopeA": 1.012505,
+      "harm": -0.000218,
+      "pass": 0.8,
+      "dev_slopeA": 0.012505,
+      "cross": false
+    },
+    {
+      "target": "CSTAT",
+      "donor": "TCDB",
+      "membership_c": 0.660497,
+      "slopeA": 0.727514,
+      "harm": 0.006458,
+      "pass": 0.45,
+      "dev_slopeA": 0.272486,
+      "cross": true
+    },
+    {
+      "target": "EBIC",
+      "donor": "TCDB",
+      "membership_c": 0.693655,
+      "slopeA": 1.052552,
+      "harm": 0.002412,
+      "pass": 0.85,
+      "dev_slopeA": 0.052552,
+      "cross": false
+    },
+    {
+      "target": "HIT I",
+      "donor": "TCDB",
+      "membership_c": 0.707136,
+      "slopeA": 0.902308,
+      "harm": 0.007177,
+      "pass": 0.95,
+      "dev_slopeA": 0.097692,
+      "cross": true
+    },
+    {
+      "target": "HIT II",
+      "donor": "TCDB",
+      "membership_c": 0.691218,
+      "slopeA": 0.717662,
+      "harm": 0.003723,
+      "pass": 0.65,
+      "dev_slopeA": 0.282338,
+      "cross": true
+    },
+    {
+      "target": "NABIS",
+      "donor": "TCDB",
+      "membership_c": 0.669051,
+      "slopeA": 0.856075,
+      "harm": 0.002934,
+      "pass": 0.75,
+      "dev_slopeA": 0.143925,
+      "cross": true
+    },
+    {
+      "target": "PEG",
+      "donor": "TCDB",
+      "membership_c": 0.565649,
+      "slopeA": 0.90182,
+      "harm": 0.003602,
+      "pass": 0.7,
+      "dev_slopeA": 0.09818,
+      "cross": true
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "TCDB",
+      "membership_c": 0.774488,
+      "slopeA": 0.513794,
+      "harm": 0.00334,
+      "pass": 0.25,
+      "dev_slopeA": 0.486206,
+      "cross": true
+    },
+    {
+      "target": "SAP",
+      "donor": "TCDB",
+      "membership_c": 0.671586,
+      "slopeA": 0.630988,
+      "harm": 0.005711,
+      "pass": 0.35,
+      "dev_slopeA": 0.369012,
+      "cross": true
+    },
+    {
+      "target": "SKB",
+      "donor": "TCDB",
+      "membership_c": 0.777436,
+      "slopeA": 0.606897,
+      "harm": 0.005025,
+      "pass": 0.35,
+      "dev_slopeA": 0.393103,
+      "cross": true
+    },
+    {
+      "target": "SLIN",
+      "donor": "TCDB",
+      "membership_c": 0.821613,
+      "slopeA": 0.825846,
+      "harm": 0.004355,
+      "pass": 0.9,
+      "dev_slopeA": 0.174154,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "TCDB",
+      "membership_c": 0.711688,
+      "slopeA": 0.890552,
+      "harm": 0.004194,
+      "pass": 0.8,
+      "dev_slopeA": 0.109448,
+      "cross": true
+    },
+    {
+      "target": "TIUS",
+      "donor": "TCDB",
+      "membership_c": 0.713456,
+      "slopeA": 0.756926,
+      "harm": 0.003925,
+      "pass": 0.65,
+      "dev_slopeA": 0.243074,
+      "cross": true
+    },
+    {
+      "target": "UK4",
+      "donor": "TCDB",
+      "membership_c": 0.645606,
+      "slopeA": 1.066478,
+      "harm": 0.000756,
+      "pass": 0.85,
+      "dev_slopeA": 0.066478,
+      "cross": false
+    },
+    {
+      "target": "APOE",
+      "donor": "TINT",
+      "membership_c": 0.74597,
+      "slopeA": 1.06378,
+      "harm": 0.005124,
+      "pass": 0.85,
+      "dev_slopeA": 0.06378,
+      "cross": true
+    },
+    {
+      "target": "CSTAT",
+      "donor": "TINT",
+      "membership_c": 0.608399,
+      "slopeA": 0.89456,
+      "harm": 0.001514,
+      "pass": 0.75,
+      "dev_slopeA": 0.10544,
+      "cross": false
+    },
+    {
+      "target": "EBIC",
+      "donor": "TINT",
+      "membership_c": 0.697919,
+      "slopeA": 1.198387,
+      "harm": 0.005853,
+      "pass": 0.7,
+      "dev_slopeA": 0.198387,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "TINT",
+      "membership_c": 0.734434,
+      "slopeA": 1.028929,
+      "harm": 0.006356,
+      "pass": 0.95,
+      "dev_slopeA": 0.028929,
+      "cross": false
+    },
+    {
+      "target": "HIT II",
+      "donor": "TINT",
+      "membership_c": 0.692174,
+      "slopeA": 0.887682,
+      "harm": 0.000477,
+      "pass": 0.65,
+      "dev_slopeA": 0.112318,
+      "cross": false
+    },
+    {
+      "target": "NABIS",
+      "donor": "TINT",
+      "membership_c": 0.702298,
+      "slopeA": 0.928486,
+      "harm": 0.0036,
+      "pass": 0.85,
+      "dev_slopeA": 0.071514,
+      "cross": false
+    },
+    {
+      "target": "PEG",
+      "donor": "TINT",
+      "membership_c": 0.713586,
+      "slopeA": 0.995326,
+      "harm": 0.002379,
+      "pass": 0.7,
+      "dev_slopeA": 0.004674,
+      "cross": false
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "TINT",
+      "membership_c": 0.649804,
+      "slopeA": 0.614608,
+      "harm": 0.001582,
+      "pass": 0.35,
+      "dev_slopeA": 0.385392,
+      "cross": false
+    },
+    {
+      "target": "SAP",
+      "donor": "TINT",
+      "membership_c": 0.615514,
+      "slopeA": 0.730665,
+      "harm": 0.002735,
+      "pass": 0.55,
+      "dev_slopeA": 0.269335,
+      "cross": false
+    },
+    {
+      "target": "SKB",
+      "donor": "TINT",
+      "membership_c": 0.754689,
+      "slopeA": 0.722006,
+      "harm": -0.001939,
+      "pass": 0.35,
+      "dev_slopeA": 0.277994,
+      "cross": false
+    },
+    {
+      "target": "SLIN",
+      "donor": "TINT",
+      "membership_c": 0.695393,
+      "slopeA": 1.064532,
+      "harm": -0.000403,
+      "pass": 0.95,
+      "dev_slopeA": 0.064532,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "TINT",
+      "membership_c": 0.711688,
+      "slopeA": 1.042869,
+      "harm": 0.007145,
+      "pass": 1,
+      "dev_slopeA": 0.042869,
+      "cross": true
+    },
+    {
+      "target": "TIUS",
+      "donor": "TINT",
+      "membership_c": 0.649339,
+      "slopeA": 0.874038,
+      "harm": 0.000572,
+      "pass": 0.8,
+      "dev_slopeA": 0.125962,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "TINT",
+      "membership_c": 0.675877,
+      "slopeA": 1.169858,
+      "harm": 0.008706,
+      "pass": 0.8,
+      "dev_slopeA": 0.169858,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "TIUS",
+      "membership_c": 0.716525,
+      "slopeA": 1.357082,
+      "harm": 0.003718,
+      "pass": 0.35,
+      "dev_slopeA": 0.357082,
+      "cross": true
+    },
+    {
+      "target": "CSTAT",
+      "donor": "TIUS",
+      "membership_c": 0.689882,
+      "slopeA": 1.082602,
+      "harm": 0.001899,
+      "pass": 0.8,
+      "dev_slopeA": 0.082602,
+      "cross": false
+    },
+    {
+      "target": "EBIC",
+      "donor": "TIUS",
+      "membership_c": 0.688449,
+      "slopeA": 1.470617,
+      "harm": 0.003677,
+      "pass": 0.35,
+      "dev_slopeA": 0.470617,
+      "cross": true
+    },
+    {
+      "target": "HIT I",
+      "donor": "TIUS",
+      "membership_c": 0.778298,
+      "slopeA": 1.272232,
+      "harm": 0.003885,
+      "pass": 0.6,
+      "dev_slopeA": 0.272232,
+      "cross": false
+    },
+    {
+      "target": "HIT II",
+      "donor": "TIUS",
+      "membership_c": 0.726316,
+      "slopeA": 1.057421,
+      "harm": -0.000874,
+      "pass": 0.7,
+      "dev_slopeA": 0.057421,
+      "cross": false
+    },
+    {
+      "target": "NABIS",
+      "donor": "TIUS",
+      "membership_c": 0.69682,
+      "slopeA": 1.116442,
+      "harm": 0.002404,
+      "pass": 0.8,
+      "dev_slopeA": 0.116442,
+      "cross": false
+    },
+    {
+      "target": "PEG",
+      "donor": "TIUS",
+      "membership_c": 0.711125,
+      "slopeA": 1.244115,
+      "harm": -0.000205,
+      "pass": 0.5,
+      "dev_slopeA": 0.244115,
+      "cross": false
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "TIUS",
+      "membership_c": 0.733117,
+      "slopeA": 0.717202,
+      "harm": 0.000363,
+      "pass": 0.3,
+      "dev_slopeA": 0.282798,
+      "cross": false
+    },
+    {
+      "target": "SAP",
+      "donor": "TIUS",
+      "membership_c": 0.704597,
+      "slopeA": 0.899195,
+      "harm": 0.00057,
+      "pass": 0.65,
+      "dev_slopeA": 0.100805,
+      "cross": false
+    },
+    {
+      "target": "SKB",
+      "donor": "TIUS",
+      "membership_c": 0.799678,
+      "slopeA": 0.764354,
+      "harm": 0.002151,
+      "pass": 0.5,
+      "dev_slopeA": 0.235646,
+      "cross": false
+    },
+    {
+      "target": "SLIN",
+      "donor": "TIUS",
+      "membership_c": 0.794684,
+      "slopeA": 1.253167,
+      "harm": 0.001993,
+      "pass": 0.65,
+      "dev_slopeA": 0.253167,
+      "cross": false
+    },
+    {
+      "target": "TCDB",
+      "donor": "TIUS",
+      "membership_c": 0.713456,
+      "slopeA": 1.278099,
+      "harm": 0.003325,
+      "pass": 0.55,
+      "dev_slopeA": 0.278099,
+      "cross": true
+    },
+    {
+      "target": "TINT",
+      "donor": "TIUS",
+      "membership_c": 0.649339,
+      "slopeA": 1.323954,
+      "harm": -0.000617,
+      "pass": 0.3,
+      "dev_slopeA": 0.323954,
+      "cross": false
+    },
+    {
+      "target": "UK4",
+      "donor": "TIUS",
+      "membership_c": 0.689559,
+      "slopeA": 1.45616,
+      "harm": 0.006482,
+      "pass": 0.2,
+      "dev_slopeA": 0.45616,
+      "cross": true
+    },
+    {
+      "target": "APOE",
+      "donor": "UK4",
+      "membership_c": 0.754215,
+      "slopeA": 0.992358,
+      "harm": -0.002251,
+      "pass": 0.8,
+      "dev_slopeA": 0.007642,
+      "cross": false
+    },
+    {
+      "target": "CSTAT",
+      "donor": "UK4",
+      "membership_c": 0.692186,
+      "slopeA": 0.739805,
+      "harm": 0.006079,
+      "pass": 0.55,
+      "dev_slopeA": 0.260195,
+      "cross": true
+    },
+    {
+      "target": "EBIC",
+      "donor": "UK4",
+      "membership_c": 0.596149,
+      "slopeA": 1.006039,
+      "harm": 0.00033,
+      "pass": 0.9,
+      "dev_slopeA": 0.006039,
+      "cross": false
+    },
+    {
+      "target": "HIT I",
+      "donor": "UK4",
+      "membership_c": 0.739054,
+      "slopeA": 0.890889,
+      "harm": 0.002655,
+      "pass": 0.95,
+      "dev_slopeA": 0.109111,
+      "cross": true
+    },
+    {
+      "target": "HIT II",
+      "donor": "UK4",
+      "membership_c": 0.695091,
+      "slopeA": 0.649144,
+      "harm": 0.006998,
+      "pass": 0.45,
+      "dev_slopeA": 0.350856,
+      "cross": true
+    },
+    {
+      "target": "NABIS",
+      "donor": "UK4",
+      "membership_c": 0.684099,
+      "slopeA": 0.77282,
+      "harm": 0.004715,
+      "pass": 0.55,
+      "dev_slopeA": 0.22718,
+      "cross": true
+    },
+    {
+      "target": "PEG",
+      "donor": "UK4",
+      "membership_c": 0.678995,
+      "slopeA": 0.803791,
+      "harm": 0.005306,
+      "pass": 0.6,
+      "dev_slopeA": 0.196209,
+      "cross": true
+    },
+    {
+      "target": "PHARMOS",
+      "donor": "UK4",
+      "membership_c": 0.728239,
+      "slopeA": 0.499037,
+      "harm": 0.003539,
+      "pass": 0.25,
+      "dev_slopeA": 0.500963,
+      "cross": true
+    },
+    {
+      "target": "SAP",
+      "donor": "UK4",
+      "membership_c": 0.658084,
+      "slopeA": 0.639684,
+      "harm": 0.003782,
+      "pass": 0.4,
+      "dev_slopeA": 0.360316,
+      "cross": true
+    },
+    {
+      "target": "SKB",
+      "donor": "UK4",
+      "membership_c": 0.772405,
+      "slopeA": 0.556964,
+      "harm": 0.011422,
+      "pass": 0.3,
+      "dev_slopeA": 0.443036,
+      "cross": true
+    },
+    {
+      "target": "SLIN",
+      "donor": "UK4",
+      "membership_c": 0.791658,
+      "slopeA": 0.898329,
+      "harm": 0.000334,
+      "pass": 1,
+      "dev_slopeA": 0.101671,
+      "cross": true
+    },
+    {
+      "target": "TCDB",
+      "donor": "UK4",
+      "membership_c": 0.645606,
+      "slopeA": 0.890525,
+      "harm": 0.001371,
+      "pass": 0.9,
+      "dev_slopeA": 0.109475,
+      "cross": false
+    },
+    {
+      "target": "TINT",
+      "donor": "UK4",
+      "membership_c": 0.675877,
+      "slopeA": 0.838723,
+      "harm": 0.006212,
+      "pass": 0.85,
+      "dev_slopeA": 0.161277,
+      "cross": true
+    },
+    {
+      "target": "TIUS",
+      "donor": "UK4",
+      "membership_c": 0.689559,
+      "slopeA": 0.668553,
+      "harm": 0.006386,
+      "pass": 0.35,
+      "dev_slopeA": 0.331447,
+      "cross": true
+    }
+  ],
+  "variants_by_target": [
+    {
+      "target": "APOE",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.087888,
+      "cstat": 0.863689,
+      "slope": 1.061212,
+      "citl": -0.002397,
+      "n_donors": 3
+    },
+    {
+      "target": "CSTAT",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.141798,
+      "cstat": 0.786115,
+      "slope": 1.075433,
+      "citl": 0.000971,
+      "n_donors": 10
+    },
+    {
+      "target": "EBIC",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.140431,
+      "cstat": 0.865986,
+      "slope": 0.970565,
+      "citl": 0.008274,
+      "n_donors": 3
+    },
+    {
+      "target": "HIT I",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.165174,
+      "cstat": 0.794225,
+      "slope": 1.097776,
+      "citl": 0.003687,
+      "n_donors": 10
+    },
+    {
+      "target": "HIT II",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.148643,
+      "cstat": 0.774025,
+      "slope": 0.967065,
+      "citl": 0.007815,
+      "n_donors": 10
+    },
+    {
+      "target": "NABIS",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.156943,
+      "cstat": 0.765736,
+      "slope": 1.107101,
+      "citl": -0.004343,
+      "n_donors": 10
+    },
+    {
+      "target": "PEG",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.145718,
+      "cstat": 0.791877,
+      "slope": 1.036743,
+      "citl": -0.009401,
+      "n_donors": 10
+    },
+    {
+      "target": "PHARMOS",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.131509,
+      "cstat": 0.681501,
+      "slope": 0.75961,
+      "citl": 0.012941,
+      "n_donors": 10
+    },
+    {
+      "target": "SAP",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.152883,
+      "cstat": 0.741477,
+      "slope": 0.861512,
+      "citl": -0.003443,
+      "n_donors": 10
+    },
+    {
+      "target": "SKB",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.17774,
+      "cstat": 0.698225,
+      "slope": 0.798515,
+      "citl": -0.023683,
+      "n_donors": 10
+    },
+    {
+      "target": "SLIN",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.146196,
+      "cstat": 0.765159,
+      "slope": 1.169882,
+      "citl": -0.005943,
+      "n_donors": 10
+    },
+    {
+      "target": "TCDB",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.158643,
+      "cstat": 0.847452,
+      "slope": 0.900727,
+      "citl": 0.009575,
+      "n_donors": 3
+    },
+    {
+      "target": "TINT",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.147094,
+      "cstat": 0.787203,
+      "slope": 1.132956,
+      "citl": -0.004846,
+      "n_donors": 10
+    },
+    {
+      "target": "TIUS",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.139173,
+      "cstat": 0.780277,
+      "slope": 0.918081,
+      "citl": -0.000379,
+      "n_donors": 10
+    },
+    {
+      "target": "UK4",
+      "variant": "C-doc: chain, same design type only",
+      "brier": 0.157901,
+      "cstat": 0.852105,
+      "slope": 1.02603,
+      "citl": 0.002631,
+      "n_donors": 3
+    },
+    {
+      "target": "APOE",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.089521,
+      "cstat": 0.860357,
+      "slope": 1.181484,
+      "citl": -0.002727,
+      "n_donors": 8.45
+    },
+    {
+      "target": "CSTAT",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.142752,
+      "cstat": 0.78366,
+      "slope": 1.009416,
+      "citl": 0.00055,
+      "n_donors": 9.75
+    },
+    {
+      "target": "EBIC",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.141019,
+      "cstat": 0.864923,
+      "slope": 1.113945,
+      "citl": 0.010293,
+      "n_donors": 9.05
+    },
+    {
+      "target": "HIT I",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.165678,
+      "cstat": 0.79474,
+      "slope": 0.973504,
+      "citl": 0.003676,
+      "n_donors": 10.55
+    },
+    {
+      "target": "HIT II",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.151016,
+      "cstat": 0.764792,
+      "slope": 0.936959,
+      "citl": 0.008729,
+      "n_donors": 8.4
+    },
+    {
+      "target": "NABIS",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.156689,
+      "cstat": 0.766485,
+      "slope": 1.04234,
+      "citl": -0.004491,
+      "n_donors": 10
+    },
+    {
+      "target": "PEG",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.146223,
+      "cstat": 0.792553,
+      "slope": 0.964513,
+      "citl": -0.010475,
+      "n_donors": 8.45
+    },
+    {
+      "target": "PHARMOS",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.140296,
+      "cstat": 0.634651,
+      "slope": 0.537627,
+      "citl": 0.009529,
+      "n_donors": 4.4
+    },
+    {
+      "target": "SAP",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.15568,
+      "cstat": 0.73379,
+      "slope": 0.848299,
+      "citl": -0.003194,
+      "n_donors": 6.4
+    },
+    {
+      "target": "SKB",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.190076,
+      "cstat": 0.661222,
+      "slope": 0.642128,
+      "citl": -0.025465,
+      "n_donors": 5.4
+    },
+    {
+      "target": "SLIN",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.14512,
+      "cstat": 0.762159,
+      "slope": 1.038625,
+      "citl": -0.006391,
+      "n_donors": 11.35
+    },
+    {
+      "target": "TCDB",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.159006,
+      "cstat": 0.846517,
+      "slope": 1.085155,
+      "citl": 0.008172,
+      "n_donors": 11.25
+    },
+    {
+      "target": "TINT",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.150288,
+      "cstat": 0.776795,
+      "slope": 0.95015,
+      "citl": -0.00368,
+      "n_donors": 8.85
+    },
+    {
+      "target": "TIUS",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.141067,
+      "cstat": 0.774011,
+      "slope": 0.88039,
+      "citl": -0.001624,
+      "n_donors": 8.7
+    },
+    {
+      "target": "UK4",
+      "variant": "C: chain, donors passing predictive check",
+      "brier": 0.159223,
+      "cstat": 0.851364,
+      "slope": 1.149068,
+      "citl": 0.002878,
+      "n_donors": 8.25
+    },
+    {
+      "target": "APOE",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.091003,
+      "cstat": 0.860205,
+      "slope": 1.249244,
+      "citl": -0.050787,
+      "n_donors": 14
+    },
+    {
+      "target": "CSTAT",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.14072,
+      "cstat": 0.78421,
+      "slope": 0.967109,
+      "citl": -0.006304,
+      "n_donors": 14
+    },
+    {
+      "target": "EBIC",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.139675,
+      "cstat": 0.864359,
+      "slope": 1.196671,
+      "citl": 0.015037,
+      "n_donors": 14
+    },
+    {
+      "target": "HIT I",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.162304,
+      "cstat": 0.795618,
+      "slope": 1.003525,
+      "citl": 0.029911,
+      "n_donors": 14
+    },
+    {
+      "target": "HIT II",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.148214,
+      "cstat": 0.771872,
+      "slope": 0.855681,
+      "citl": -0.016104,
+      "n_donors": 14
+    },
+    {
+      "target": "NABIS",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.155442,
+      "cstat": 0.766777,
+      "slope": 1.001306,
+      "citl": -0.02266,
+      "n_donors": 14
+    },
+    {
+      "target": "PEG",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.149275,
+      "cstat": 0.793006,
+      "slope": 0.918257,
+      "citl": -0.062976,
+      "n_donors": 14
+    },
+    {
+      "target": "PHARMOS",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.135336,
+      "cstat": 0.680575,
+      "slope": 0.69067,
+      "citl": -0.042147,
+      "n_donors": 14
+    },
+    {
+      "target": "SAP",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.152673,
+      "cstat": 0.745526,
+      "slope": 0.788441,
+      "citl": -0.011906,
+      "n_donors": 14
+    },
+    {
+      "target": "SKB",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.175066,
+      "cstat": 0.697154,
+      "slope": 0.721834,
+      "citl": -0.043057,
+      "n_donors": 14
+    },
+    {
+      "target": "SLIN",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.143738,
+      "cstat": 0.761725,
+      "slope": 1.055158,
+      "citl": 0.012229,
+      "n_donors": 14
+    },
+    {
+      "target": "TCDB",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.170978,
+      "cstat": 0.847557,
+      "slope": 1.111837,
+      "citl": 0.106568,
+      "n_donors": 14
+    },
+    {
+      "target": "TINT",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.148028,
+      "cstat": 0.783593,
+      "slope": 0.997735,
+      "citl": 0.035685,
+      "n_donors": 14
+    },
+    {
+      "target": "TIUS",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.13873,
+      "cstat": 0.779448,
+      "slope": 0.83543,
+      "citl": -0.017206,
+      "n_donors": 14
+    },
+    {
+      "target": "UK4",
+      "variant": "N: naive pool, common intercept",
+      "brier": 0.176044,
+      "cstat": 0.851152,
+      "slope": 1.261231,
+      "citl": 0.11627,
+      "n_donors": 14
+    },
+    {
+      "target": "APOE",
+      "variant": "T: target slice only",
+      "brier": 0.099117,
+      "cstat": 0.831307,
+      "slope": 0.678991,
+      "citl": -0.001521,
+      "n_donors": 0
+    },
+    {
+      "target": "CSTAT",
+      "variant": "T: target slice only",
+      "brier": 0.155893,
+      "cstat": 0.748967,
+      "slope": 0.698709,
+      "citl": -0.000477,
+      "n_donors": 0
+    },
+    {
+      "target": "EBIC",
+      "variant": "T: target slice only",
+      "brier": 0.154261,
+      "cstat": 0.841675,
+      "slope": 0.696505,
+      "citl": 0.013031,
+      "n_donors": 0
+    },
+    {
+      "target": "HIT I",
+      "variant": "T: target slice only",
+      "brier": 0.182503,
+      "cstat": 0.760621,
+      "slope": 0.623259,
+      "citl": 0.000874,
+      "n_donors": 0
+    },
+    {
+      "target": "HIT II",
+      "variant": "T: target slice only",
+      "brier": 0.167144,
+      "cstat": 0.714165,
+      "slope": 0.599512,
+      "citl": 0.009034,
+      "n_donors": 0
+    },
+    {
+      "target": "NABIS",
+      "variant": "T: target slice only",
+      "brier": 0.174226,
+      "cstat": 0.719319,
+      "slope": 0.630213,
+      "citl": -0.009822,
+      "n_donors": 0
+    },
+    {
+      "target": "PEG",
+      "variant": "T: target slice only",
+      "brier": 0.161849,
+      "cstat": 0.76163,
+      "slope": 0.656894,
+      "citl": -0.013134,
+      "n_donors": 0
+    },
+    {
+      "target": "PHARMOS",
+      "variant": "T: target slice only",
+      "brier": 0.147993,
+      "cstat": 0.61351,
+      "slope": 0.367417,
+      "citl": 0.008223,
+      "n_donors": 0
+    },
+    {
+      "target": "SAP",
+      "variant": "T: target slice only",
+      "brier": 0.164074,
+      "cstat": 0.709122,
+      "slope": 0.643621,
+      "citl": -0.002818,
+      "n_donors": 0
+    },
+    {
+      "target": "SKB",
+      "variant": "T: target slice only",
+      "brier": 0.215436,
+      "cstat": 0.618082,
+      "slope": 0.22036,
+      "citl": -0.040051,
+      "n_donors": 0
+    },
+    {
+      "target": "SLIN",
+      "variant": "T: target slice only",
+      "brier": 0.157282,
+      "cstat": 0.745228,
+      "slope": 0.440816,
+      "citl": -0.005803,
+      "n_donors": 0
+    },
+    {
+      "target": "TCDB",
+      "variant": "T: target slice only",
+      "brier": 0.171491,
+      "cstat": 0.829073,
+      "slope": 0.786574,
+      "citl": 0.007641,
+      "n_donors": 0
+    },
+    {
+      "target": "TINT",
+      "variant": "T: target slice only",
+      "brier": 0.15686,
+      "cstat": 0.768236,
+      "slope": 0.68575,
+      "citl": -0.005477,
+      "n_donors": 0
+    },
+    {
+      "target": "TIUS",
+      "variant": "T: target slice only",
+      "brier": 0.15301,
+      "cstat": 0.745262,
+      "slope": 0.659398,
+      "citl": -0.004142,
+      "n_donors": 0
+    },
+    {
+      "target": "UK4",
+      "variant": "T: target slice only",
+      "brier": 0.171824,
+      "cstat": 0.832153,
+      "slope": 0.735073,
+      "citl": 0.000837,
+      "n_donors": 0
+    },
+    {
+      "target": "APOE",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.090091,
+      "cstat": 0.859824,
+      "slope": 1.258618,
+      "citl": -0.002537,
+      "n_donors": 14
+    },
+    {
+      "target": "CSTAT",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.142316,
+      "cstat": 0.784104,
+      "slope": 0.981077,
+      "citl": 0.00104,
+      "n_donors": 14
+    },
+    {
+      "target": "EBIC",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.1413,
+      "cstat": 0.864566,
+      "slope": 1.211155,
+      "citl": 0.010258,
+      "n_donors": 14
+    },
+    {
+      "target": "HIT I",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.164815,
+      "cstat": 0.795283,
+      "slope": 1.012531,
+      "citl": 0.003946,
+      "n_donors": 14
+    },
+    {
+      "target": "HIT II",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.149546,
+      "cstat": 0.771967,
+      "slope": 0.867473,
+      "citl": 0.008198,
+      "n_donors": 14
+    },
+    {
+      "target": "NABIS",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.155953,
+      "cstat": 0.767353,
+      "slope": 1.011735,
+      "citl": -0.005077,
+      "n_donors": 14
+    },
+    {
+      "target": "PEG",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.145493,
+      "cstat": 0.793534,
+      "slope": 0.9433,
+      "citl": -0.009527,
+      "n_donors": 14
+    },
+    {
+      "target": "PHARMOS",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.132091,
+      "cstat": 0.679613,
+      "slope": 0.692842,
+      "citl": 0.013085,
+      "n_donors": 14
+    },
+    {
+      "target": "SAP",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.153438,
+      "cstat": 0.744781,
+      "slope": 0.796631,
+      "citl": -0.004419,
+      "n_donors": 14
+    },
+    {
+      "target": "SKB",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.179336,
+      "cstat": 0.695761,
+      "slope": 0.72253,
+      "citl": -0.022711,
+      "n_donors": 14
+    },
+    {
+      "target": "SLIN",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.145305,
+      "cstat": 0.761852,
+      "slope": 1.069691,
+      "citl": -0.006455,
+      "n_donors": 14
+    },
+    {
+      "target": "TCDB",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.158845,
+      "cstat": 0.846775,
+      "slope": 1.114062,
+      "citl": 0.008268,
+      "n_donors": 14
+    },
+    {
+      "target": "TINT",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.147688,
+      "cstat": 0.78422,
+      "slope": 1.015931,
+      "citl": -0.005495,
+      "n_donors": 14
+    },
+    {
+      "target": "TIUS",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.139679,
+      "cstat": 0.780127,
+      "slope": 0.846736,
+      "citl": -0.000409,
+      "n_donors": 14
+    },
+    {
+      "target": "UK4",
+      "variant": "U: usual IPD-MA, study intercepts",
+      "brier": 0.160472,
+      "cstat": 0.850848,
+      "slope": 1.265683,
+      "citl": 0.002521,
+      "n_donors": 14
+    }
+  ],
+  "meta": [
+    {
+      "name": "APOE",
+      "type": "OBS",
+      "n": 756,
+      "mort": 0.154762,
+      "_row": "APOE"
+    },
+    {
+      "name": "CSTAT",
+      "type": "RCT",
+      "n": 517,
+      "mort": 0.222437,
+      "_row": "CSTAT"
+    },
+    {
+      "name": "EBIC",
+      "type": "OBS",
+      "n": 822,
+      "mort": 0.341849,
+      "_row": "EBIC"
+    },
+    {
+      "name": "HIT I",
+      "type": "RCT",
+      "n": 350,
+      "mort": 0.282857,
+      "_row": "HIT I"
+    },
+    {
+      "name": "HIT II",
+      "type": "RCT",
+      "n": 819,
+      "mort": 0.229548,
+      "_row": "HIT II"
+    },
+    {
+      "name": "NABIS",
+      "type": "RCT",
+      "n": 385,
+      "mort": 0.262338,
+      "_row": "NABIS"
+    },
+    {
+      "name": "PEG",
+      "type": "RCT",
+      "n": 1510,
+      "mort": 0.239735,
+      "_row": "PEG"
+    },
+    {
+      "name": "PHARMOS",
+      "type": "RCT",
+      "n": 856,
+      "mort": 0.169393,
+      "_row": "PHARMOS"
+    },
+    {
+      "name": "SAP",
+      "type": "RCT",
+      "n": 919,
+      "mort": 0.230686,
+      "_row": "SAP"
+    },
+    {
+      "name": "SKB",
+      "type": "RCT",
+      "n": 126,
+      "mort": 0.269841,
+      "_row": "SKB"
+    },
+    {
+      "name": "SLIN",
+      "type": "RCT",
+      "n": 409,
+      "mort": 0.229829,
+      "_row": "SLIN"
+    },
+    {
+      "name": "TCDB",
+      "type": "OBS",
+      "n": 603,
+      "mort": 0.437811,
+      "_row": "TCDB"
+    },
+    {
+      "name": "TINT",
+      "type": "RCT",
+      "n": 1118,
+      "mort": 0.248658,
+      "_row": "TINT"
+    },
+    {
+      "name": "TIUS",
+      "type": "RCT",
+      "n": 1041,
+      "mort": 0.216138,
+      "_row": "TIUS"
+    },
+    {
+      "name": "UK4",
+      "type": "OBS",
+      "n": 791,
+      "mort": 0.453856,
+      "_row": "UK4"
+    }
+  ]
+}

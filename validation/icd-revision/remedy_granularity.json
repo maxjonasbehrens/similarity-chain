@@ -1,0 +1,14 @@
+{
+ "113": {
+  "retained": 0.9251729053054479,
+  "schema_match": 0.017699115044247787,
+  "inv_deaths": 2.6121914457695997e-06,
+  "n_cats": 110
+ },
+ "chapter": {
+  "retained": 0.9518529580020567,
+  "schema_match": 0.0,
+  "inv_deaths": 0.0,
+  "n_cats": 16
+ }
+}

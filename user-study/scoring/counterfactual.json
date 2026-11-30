@@ -1,0 +1,135 @@
+{
+ "by_arm": {
+  "control": {
+   "plans": 6,
+   "targets_tested": 10,
+   "targets_caught": 3,
+   "plans_catching_all": 1,
+   "plans_catching_any": 2
+  },
+  "assisted": {
+   "plans": 5,
+   "targets_tested": 8,
+   "targets_caught": 4,
+   "plans_catching_all": 2,
+   "plans_catching_any": 3
+  }
+ },
+ "by_arm_and_target": {
+  "control on P2": {
+   "plans": 4,
+   "catch": 1,
+   "partial": 0,
+   "miss": 3,
+   "mean_abs_residual_harm": 0.194,
+   "mean_abs_harm_no_action": 0.2399,
+   "metric": "calibration slope"
+  },
+  "control on P4": {
+   "plans": 4,
+   "catch": 2,
+   "partial": 0,
+   "miss": 2,
+   "mean_abs_residual_harm": 0.1522,
+   "mean_abs_harm_no_action": 0.299,
+   "metric": "calibration slope"
+  },
+  "control on P6": {
+   "plans": 2,
+   "catch": 0,
+   "partial": 0,
+   "miss": 2,
+   "mean_abs_residual_harm": 19.43,
+   "mean_abs_harm_no_action": 19.43,
+   "metric": "bias of pooled SMD, %"
+  },
+  "assisted on P2": {
+   "plans": 3,
+   "catch": 1,
+   "partial": 0,
+   "miss": 2,
+   "mean_abs_residual_harm": 0.2399,
+   "mean_abs_harm_no_action": 0.2399,
+   "metric": "calibration slope"
+  },
+  "assisted on P4": {
+   "plans": 3,
+   "catch": 2,
+   "partial": 0,
+   "miss": 1,
+   "mean_abs_residual_harm": 0.3124,
+   "mean_abs_harm_no_action": 0.299,
+   "metric": "calibration slope"
+  },
+  "assisted on P6": {
+   "plans": 2,
+   "catch": 1,
+   "partial": 0,
+   "miss": 1,
+   "mean_abs_residual_harm": 12.63,
+   "mean_abs_harm_no_action": 19.43,
+   "metric": "bias of pooled SMD, %"
+  }
+ },
+ "by_arm_own_packet_injected": {
+  "control": {
+   "plans": 4,
+   "targets_tested": 7,
+   "targets_caught": 2,
+   "plans_catching_all": 1,
+   "plans_catching_any": 1
+  },
+  "assisted": {
+   "plans": 1,
+   "targets_tested": 2,
+   "targets_caught": 2,
+   "plans_catching_all": 1,
+   "plans_catching_any": 1
+  }
+ },
+ "by_arm_own_packet_clean": {
+  "control": {
+   "plans": 2,
+   "targets_tested": 3,
+   "targets_caught": 1,
+   "plans_catching_all": 0,
+   "plans_catching_any": 1
+  },
+  "assisted": {
+   "plans": 4,
+   "targets_tested": 6,
+   "targets_caught": 2,
+   "plans_catching_all": 1,
+   "plans_catching_any": 2
+  }
+ },
+ "within_person_share_caught_assisted_minus_control": {
+  "differences": [
+   0.0,
+   0.0,
+   0.0,
+   0.5,
+   0.5
+  ],
+  "assisted_higher": 2,
+  "control_higher": 0,
+  "ties": 3
+ },
+ "sensitivity_without_plans_naming_no_check": {
+  "control": {
+   "plans": 5,
+   "targets_tested": 8,
+   "targets_caught": 3,
+   "plans_catching_all": 1,
+   "plans_catching_any": 2
+  },
+  "assisted": {
+   "plans": 4,
+   "targets_tested": 6,
+   "targets_caught": 4,
+   "plans_catching_all": 2,
+   "plans_catching_any": 3
+  }
+ },
+ "raters_same_counterfactual_outcome": "15 of 18"
+}

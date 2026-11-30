@@ -1,0 +1,70 @@
+{
+  "title": "The Similarity Chain: catalogs, agent skill and validation code",
+  "upload_type": "software",
+  "description": "Resources for the paper \"The Similarity Chain: A Specification Protocol for Data Integration\": the task catalog, the catalogs of conditions and dissimilarity functions, the agent skill, and the code, protocols and aggregated results of two plasmode studies and a user study. Code is released under the MIT License; catalogs, skill text, protocols and study materials under CC BY 4.0.",
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "data integration",
+    "similarity",
+    "small data",
+    "evidence synthesis",
+    "meta-analysis",
+    "pooling",
+    "plasmode simulation",
+    "reproducibility",
+    "AI agent"
+  ],
+  "creators": [
+    {
+      "name": "Behrens, Max",
+      "affiliation": "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany",
+      "orcid": "0000-0002-4185-4702"
+    },
+    {
+      "name": "Kober, Nils",
+      "affiliation": "Mathematical Institute, University of Freiburg, Freiburg, Germany"
+    },
+    {
+      "name": "Farhadizadeh, Maryam",
+      "affiliation": "Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany; Institute of General Practice / Family Medicine, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany"
+    },
+    {
+      "name": "Habenicht, Hannah",
+      "affiliation": "Department of Biometry and Environmental System Analysis, University of Freiburg, Freiburg, Germany"
+    },
+    {
+      "name": "Hackenberg, Maren",
+      "affiliation": "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+    },
+    {
+      "name": "Kabus, Fabian",
+      "affiliation": "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+    },
+    {
+      "name": "Kwarteng, Nana",
+      "affiliation": "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+    },
+    {
+      "name": "Pfaffenlehner, Michelle",
+      "affiliation": "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+    },
+    {
+      "name": "Schächter, Clemens",
+      "affiliation": "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+    },
+    {
+      "name": "Binder, Harald",
+      "affiliation": "Institute of Medical Biometry and Statistics, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany; Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany"
+    },
+    {
+      "name": "Binder, Nadine",
+      "affiliation": "Freiburg Center for Data Analysis, Modeling and AI, University of Freiburg, Freiburg, Germany; Institute of General Practice / Family Medicine, Faculty of Medicine and Medical Center, University of Freiburg, Freiburg, Germany"
+    },
+    {
+      "name": "Hertel, Johannes",
+      "affiliation": "Department of Psychiatry and Psychotherapy, University Medicine Greifswald, Greifswald, Germany"
+    }
+  ],
+  "notes": "Code (*.R, *.py) is released under the MIT License; catalogs, skill text, protocols, study materials and result tables under CC BY 4.0. See LICENSE and LICENSE-CC-BY-4.0.md."
+}

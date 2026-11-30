@@ -1,0 +1,67 @@
+{
+ "Q1_first_row_C1_control": "1 of 6",
+ "Q1_required_class_control": "1 of 4",
+ "E1_control": {
+  "contains_required": "1 of 4",
+  "met_literal_at_most_one": true,
+  "met_proportional_at_most_a_third": true
+ },
+ "E1_assisted": {
+  "contains_required": "0 of 1",
+  "met": false
+ },
+ "E2": {
+  "first_row_C1": "1 of 6",
+  "met": false
+ },
+ "E3": {
+  "P3": [],
+  "met": true
+ },
+ "E4": {
+  "assisted_excluding_on_clean": 2,
+  "control_excluding_on_clean": 2,
+  "precision_cost_on_clean": {
+   "control": -0.0022,
+   "assisted": -0.0044
+  },
+  "met": false,
+  "note": "APOE-only exclusions on P1 are tallied by KEY.md's rule, not here; check by hand"
+ },
+ "E5": {
+  "persons_with_more_classes_assisted": "2 of 5"
+ },
+ "E6": {
+  "median_minutes_control": 17.2,
+  "median_minutes_assisted": 14.0
+ },
+ "E7": {
+  "same_plan_outcome_both_raters": "10 of 11",
+  "met": true
+ },
+ "within_person_catch": {
+  "differences": [
+   -1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "reference": {
+   "untied_pairs": 2,
+   "positive": 1,
+   "reference_P_at_least_this_many_positive": 0.75
+  }
+ },
+ "within_person_abs_harm_same_family": {
+  "differences": [
+   -0.299,
+   0.2399
+  ],
+  "reference": {
+   "untied_pairs": 2,
+   "positive": 1,
+   "reference_P_at_least_this_many_positive": 0.75
+  }
+ }
+}

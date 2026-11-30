@@ -1,0 +1,78 @@
+{
+ "persons": 5,
+ "per_step": {
+  "pooling 1 Definitions": {
+   "left_out": 1,
+   "already": 1,
+   "added": 1
+  },
+  "pooling 2 Coding": {
+   "left_out": 1,
+   "added": 2
+  },
+  "pooling 3 Patient mix": {
+   "left_out": 1,
+   "added": 1,
+   "already": 1
+  },
+  "pooling 4 Same relationship": {
+   "left_out": 2,
+   "already": 1
+  },
+  "meta 1 Outcome measurement": {
+   "already": 2
+  },
+  "meta 2 Who was enrolled": {
+   "already": 2
+  },
+  "meta 3 Patient mix": {
+   "already": 2
+  }
+ },
+ "answer_against_plan": {
+  "already": {
+   "not_in_plan": 5,
+   "in_plan": 4
+  },
+  "added": {
+   "in_plan": 2,
+   "not_in_plan": 2
+  },
+  "left_out": {
+   "not_in_plan": 5
+  }
+ },
+ "persons_adding_at_least_one_step": "2 of 5",
+ "steps_added_per_person": [
+  0,
+  0,
+  0,
+  2,
+  2
+ ],
+ "step_class_map": {
+  "pooling 1 Definitions": [
+   "C2",
+   "C4"
+  ],
+  "pooling 2 Coding": [
+   "C3"
+  ],
+  "pooling 3 Patient mix": [
+   "C1"
+  ],
+  "pooling 4 Same relationship": [
+   "C8"
+  ],
+  "meta 1 Outcome measurement": [
+   "C2",
+   "C4"
+  ],
+  "meta 2 Who was enrolled": [
+   "C5"
+  ],
+  "meta 3 Patient mix": [
+   "C1"
+  ]
+ }
+}

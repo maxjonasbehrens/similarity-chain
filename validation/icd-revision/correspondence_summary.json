@@ -1,0 +1,51 @@
+{
+ "deaths": 2296922,
+ "deaths_changing_category": 171872,
+ "share_changing_category": 0.0748,
+ "causes_with_5000_icd9_deaths": 59,
+ "both_at_least_95": {
+  "causes": 21,
+  "ratio_range": [
+   0.979,
+   1.036
+  ],
+  "share_of_icd9_deaths_in_assessed_causes": 0.46
+ },
+ "either_below_90": {
+  "causes": 24,
+  "ratio_range": [
+   0.695,
+   1.632
+  ]
+ },
+ "between": {
+  "causes": 14
+ },
+ "spearman_abs_ratio_minus_1_vs_min_retention_purity": -0.908,
+ "examples": [
+  {
+   "cause": "Pneumonia",
+   "icd9": 82302,
+   "icd10": 57172,
+   "retention": 0.677,
+   "purity": 0.974,
+   "ratio": 0.695
+  },
+  {
+   "cause": "Alzheimers disease",
+   "icd9": 21292,
+   "icd10": 33667,
+   "retention": 0.967,
+   "purity": 0.612,
+   "ratio": 1.581
+  },
+  {
+   "cause": "Alcoholic liver disease",
+   "icd9": 11962,
+   "icd10": 11971,
+   "retention": 0.871,
+   "purity": 0.87,
+   "ratio": 1.001
+  }
+ ]
+}

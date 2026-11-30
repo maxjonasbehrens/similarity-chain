@@ -1,0 +1,128 @@
+
+==============================================================================
+1. THE CONVENTIONAL CHECK, ON THIS DATA
+==============================================================================
+
+Deaths analysed             2,296,922
+Same 2.3M people under both codings, so:
+
+  age distribution          IDENTICAL   (SMD = 0.000)
+  sex distribution          IDENTICAL   (SMD = 0.000)
+  race, state, education    IDENTICAL   (SMD = 0.000)
+  month of death            IDENTICAL   (SMD = 0.000)
+  sample size               IDENTICAL
+
+Any Table 1 comparison, any standardised mean difference, any propensity
+overlap diagnostic, any distributional distance: all return exactly zero
+difference. Not "small". Zero.
+
+The conventional check is not merely insensitive here. There is nothing
+distributional to detect, because the covariates are the same numbers.
+
+==============================================================================
+2. WHAT THE GATE CHECK ASKS INSTEAD
+==============================================================================
+
+The chain's question for this task is not "do the populations look alike" but
+"is the outcome variable the same construct in both sources".
+
+  deaths keeping their cause category   2,125,050  (92.52%)
+  deaths CHANGING cause category        171,872  (7.48%)
+
+Same person, same death, same certificate. Different answer.
+
+==============================================================================
+3. COMPARABILITY RATIOS FROM THE MICRODATA
+==============================================================================
+
+Ratio = (deaths in category under ICD-10) / (same deaths under ICD-9).
+1.000 would mean the revision left the category's count untouched.
+Restricted to categories with >= 5,000 ICD-9 deaths so ratios are stable.
+
+  ratio      ICD-9    ICD-10  category
+------------------------------------------------------------------------------
+  1.632      7,607    12,411  In situ neoplasms, benign neoplasms and neop
+  1.581     21,292    33,667  Alzheimers disease
+  1.492     10,596    15,812  Other and unspecified nontransport accidents
+  1.327     22,224    29,487  Renal failure
+  1.190     21,336    25,390  Septicemia
+  1.138     56,961    64,806  All other and unspecified malignant neoplasm
+  1.116     12,884    14,381  Essential (primary) hypertension and hyperte
+  1.110     18,621    20,676  Other diseases of respiratory system
+    ...
+  0.914    160,672   146,846  All other diseases (Residual)
+  0.910      6,278     5,716  Other and unspecified infectious and parasit
+  0.896     11,740    10,514  Congenital malformations, deformations and c
+  0.885      5,614     4,971  Asthma
+  0.850     10,746     9,133  Other diseases of arteries, arterioles and c
+  0.798     25,973    20,739  Hypertensive heart disease
+  0.772     13,916    10,743  Falls
+  0.695     82,302    57,172  Pneumonia
+
+==============================================================================
+4. WHERE THE MOVED DEATHS GO
+==============================================================================
+
+The ratio says how many; the confusion matrix says where. For the categories
+that move most, here are the ICD-9 categories that feed them.
+
+
+In situ neoplasms, benign neoplasms and neoplasms of uncerta
+  ICD-9 7,607 -> ICD-10 12,411   (ratio 1.632)
+    +  2,804 arrive from: All other diseases (Residual)
+    +    914 arrive from: Congenital malformations, deformations and chromos
+    +    394 arrive from: Anemias
+
+Alzheimers disease
+  ICD-9 21,292 -> ICD-10 33,667   (ratio 1.581)
+    + 11,763 arrive from: All other diseases (Residual)
+    +    390 arrive from: Pneumonia
+    +    360 arrive from: All other forms of heart disease
+
+Other and unspecified nontransport accidents and their seque
+  ICD-9 10,596 -> ICD-10 15,812   (ratio 1.492)
+    +  3,637 arrive from: Falls
+    +    425 arrive from: Motor vehicle accidents
+    +    302 arrive from: All other diseases (Residual)
+
+==============================================================================
+5. WHAT THIS DOES TO A TREND
+==============================================================================
+
+A researcher pools 1996-1998 (ICD-9) with 1999-2001 (ICD-10) and reports the
+change in cause-specific mortality. Assume the TRUE underlying rate is flat --
+nothing about disease incidence changed at midnight on 31 December 1998.
+
+The apparent change from the coding revision alone:
+
+ apparent change  category
+------------------------------------------------------------------------------
+          +63.2%  In situ neoplasms, benign neoplasms and neoplasms of unc
+          +58.1%  Alzheimers disease
+          +49.2%  Other and unspecified nontransport accidents and their s
+          +32.7%  Renal failure
+          +19.0%  Septicemia
+          -11.5%  Asthma
+          -15.0%  Other diseases of arteries, arterioles and capillaries
+          -20.2%  Hypertensive heart disease
+          -22.8%  Falls
+          -30.5%  Pneumonia
+
+Every one of these is an artifact. No epidemiology, no change in risk factors,
+no change in diagnosis or treatment. Only the coding rules changed.
+
+==============================================================================
+6. SUMMARY
+==============================================================================
+
+Categories examined (>= 5,000 deaths)          59
+  with >= 10% apparent change from coding      15
+  largest inflation                            1.632x
+  largest deflation                            0.695x
+
+Conventional check would report                NO DIFFERENCE (all SMD = 0)
+Gate check would report                        outcome construct not equivalent
+
+The gate failure is real, large, heterogeneous across causes, and completely
+invisible to every distributional comparison -- not because the check is weak,
+but because it is answering a different question.
