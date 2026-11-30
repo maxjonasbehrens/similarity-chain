@@ -120,9 +120,9 @@ studies) and in `user-study/scoring/` and `user-study/executor/`.
 
 ## Citation
 
-Please cite the paper and this repository; see `CITATION.cff`. The DOI of the
-archived release is shown on the repository page once the release is on
-Zenodo.
+Please cite the paper and this repository; see `CITATION.cff`. Version 1.0.0
+is archived on Zenodo: https://doi.org/10.5281/zenodo.24687727. The DOI
+https://doi.org/10.5281/zenodo.24687726 always resolves to the latest version.
 
 ## License
 

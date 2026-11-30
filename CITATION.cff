@@ -4,6 +4,8 @@ type: software
 title: "The Similarity Chain: catalogs, agent skill and validation code"
 version: 1.0.0
 date-released: 2026-11-30
+doi: 10.5281/zenodo.24687727
+repository-code: "https://github.com/maxjonasbehrens/similarity-chain"
 license:
   - MIT
   - CC-BY-4.0
